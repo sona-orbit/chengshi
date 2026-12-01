@@ -1,5 +1,233 @@
 [
  {
+  "slug": "qimen-eight-doors-meaning",
+  "date": "2026-12-02",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/chengshi/runs/2026-12-02-qimen-eight-doors-meaning",
+  "langs": {
+   "zh-Hant": {
+    "title": "奇門遁甲八門怎麼看？休生傷杜景死驚開的方位、五行與意思",
+    "desc": "八門是休、生、傷、杜、景、死、驚、開。一張表看懂方位、五行和傳統意思，再對照四部古書各說宜做什麼、三種吉凶分法，以及八門落八宮的門迫對照表。",
+    "hero_alt": "插畫：青色方塊身體的小奇站在圓形廣場中央，四周圍著一圈八扇不同顏色的門"
+   },
+   "zh-Hans": {
+    "title": "奇门遁甲八门怎么看？休生伤杜景死惊开的方位、五行与意思",
+    "desc": "八门是休、生、伤、杜、景、死、惊、开。一张表看懂方位、五行和传统意思，再对照四部古书各说宜做什么、三种吉凶分法，以及八门落八宫的门迫对照表。",
+    "hero_alt": "插画：青色方块身体的小奇站在圆形广场中央，四周围着一圈八扇不同颜色的门"
+   },
+   "en": {
+    "title": "Qimen Dunjia Eight Doors: Meanings, Directions, Elements",
+    "desc": "A guide to the Eight Doors of Qimen Dunjia: their directions, elements, traditional uses, ways to classify them, and Door Clash in the Nine Palaces.",
+    "hero_alt": "Illustration of Xiaoqi, a teal square character, standing in a circular plaza surrounded by eight doors of different colors"
+   },
+   "es": {
+    "title": "Las Ocho Puertas del Qimen Dunjia: significado y dirección",
+    "desc": "Guía de las Ocho Puertas del Qimen Dunjia: direcciones, elementos, usos tradicionales, formas de clasificarlas y Choque de Puerta.",
+    "hero_alt": "Ilustración de Xiaoqi, un personaje cuadrado de color verde azulado, en una plaza circular rodeada de ocho puertas de distintos colores"
+   },
+   "de": {
+    "title": "Die acht Tore im Qimen Dunjia: Bedeutung und Richtungen",
+    "desc": "Die acht Tore im Qimen Dunjia: Richtungen, Elemente, traditionelle Verwendung, Einordnung und Torkonflikt in den neun Palästen.",
+    "hero_alt": "Illustration von Xiaoqi, einer türkisfarbenen, quadratischen Figur auf einem runden Platz mit acht verschiedenfarbigen Toren"
+   },
+   "fr": {
+    "title": "Les huit portes du Qimen Dunjia : sens et directions",
+    "desc": "Découvrez les huit portes du Qimen Dunjia : directions, éléments, usages traditionnels et conflits de porte dans les neuf palais.",
+    "hero_alt": "Illustration de Xiaoqi, personnage carré bleu-vert, dans une place circulaire entourée de huit portes de couleurs différentes"
+   },
+   "pt-BR": {
+    "title": "Oito Portas do Qimen Dunjia: significados e direções",
+    "desc": "Conheça as Oito Portas do Qimen Dunjia: direções, elementos, usos tradicionais, formas de classificação e Conflito da Porta nos Nove Palácios.",
+    "hero_alt": "Ilustração de Xiaoqi, um personagem quadrado verde-azulado, em uma praça circular cercada por oito portas de cores diferentes"
+   },
+   "ja": {
+    "title": "奇門遁甲の八門とは？休・生・傷・杜・景・死・驚・開の方位と五行",
+    "desc": "奇門遁甲の八門を、方位・五行・伝統的な意味から紹介します。古書4冊に記された用途、3種類の吉凶の分け方、八門と八宮の門迫も表で確認できます。",
+    "hero_alt": "イラスト：青い四角い体の小奇が円形の広場の中央に立ち、周囲を色の異なる8つの門が取り囲んでいます"
+   },
+   "ko": {
+    "title": "기문둔갑 팔문 뜻과 방위·오행 알아보기: 8개 문 비교표",
+    "desc": "기문둔갑 팔문의 방위, 오행, 전통적 의미를 표로 살펴보고 고서 네 권의 설명과 세 가지 길흉 분류, 문박 대조표를 비교해요.",
+    "hero_alt": "삽화: 청록색 네모 몸을 한 샤오치가 원형 광장 중앙에 서 있고, 주위에는 색이 서로 다른 문 여덟 개가 둘러서 있어요"
+   },
+   "vi": {
+    "title": "Bát Môn trong Kỳ Môn Độn Giáp là gì? Ý nghĩa, phương vị và ngũ hành của 8 môn",
+    "desc": "Tìm hiểu phương vị, ngũ hành và ý nghĩa truyền thống của Bát Môn, cùng cách các sách cổ phân loại và giải thích Môn Bách.",
+    "hero_alt": "Tranh minh họa: Tiểu Kỳ với thân hình khối vuông màu xanh đứng giữa quảng trường hình tròn, xung quanh là tám cánh cửa có màu sắc khác nhau"
+   }
+  }
+ },
+ {
+  "slug": "qimen-nine-palaces-bagua",
+  "date": "2026-12-02",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/chengshi/runs/2026-12-02-qimen-nine-palaces-bagua",
+  "langs": {
+   "zh-Hant": {
+    "title": "奇門遁甲九宮怎麼看？後天八卦方位、洛書數字與五行對照表",
+    "desc": "奇門遁甲的九宮就是後天八卦加上中央。一張表看懂坎一到離九的方位、角度、五行與節氣，再講為什麼南在上、照數字走和繞圈走差在哪，以及中五宮寄到哪裡。",
+    "hero_alt": "插畫：青色方塊身體的小奇站在一張三乘三的彩色方格地墊中央，手上拿著指南針"
+   },
+   "zh-Hans": {
+    "title": "奇门遁甲九宫怎么看？后天八卦方位、洛书数字与五行对照表",
+    "desc": "奇门遁甲的九宫就是后天八卦加上中央。一张表看懂坎一到离九的方位、角度、五行与节气，再讲为什么南在上、照数字走和绕圈走差在哪，以及中五宫寄到哪里。",
+    "hero_alt": "插画：青色方块身体的小奇站在一张三乘三的彩色方格地垫中央，手上拿着指南针"
+   },
+   "en": {
+    "title": "Qimen Dunjia Nine Palaces: Bagua Directions, Numbers, Elements",
+    "desc": "A guide to the Qimen Nine Palaces, with Later Heaven bagua directions, Lo Shu numbers, elements, solar terms, and a south-up chart.",
+    "hero_alt": "Illustration: Xiaoqi, a small character with a teal square body, stands in the center of a colorful three-by-three grid mat holding a compass"
+   },
+   "es": {
+    "title": "Los Nueve Palacios del Qimen: direcciones, números y elementos",
+    "desc": "Guía de los Nueve Palacios del Qimen: direcciones del bagua del Cielo Posterior, números del Lo Shu, elementos, términos solares y carta con el sur arriba.",
+    "hero_alt": "Ilustración: Xiaoqi, un pequeño personaje de cuerpo cuadrado verde azulado, está en el centro de una colorida cuadrícula de tres por tres y sostiene una brújula"
+   },
+   "de": {
+    "title": "Qimen Dunjia: neun Paläste, Richtungen und Elemente",
+    "desc": "Ein Überblick über die neun Paläste im Qimen: Richtungen des Späteren Himmels, Lo-Shu-Zahlen, Elemente, Solartermine und ein Chart mit Süden oben.",
+    "hero_alt": "Illustration: Xiaoqi, eine kleine Figur mit türkisfarbenem, quadratischem Körper, steht mit einem Kompass in der Mitte einer bunten Rastermatte mit drei mal drei Feldern"
+   },
+   "fr": {
+    "title": "Les neuf palais du Qimen : directions, nombres et éléments",
+    "desc": "Découvrez les neuf palais du Qimen : directions du bagua du Ciel postérieur, nombres du Lo Shu, éléments, termes solaires et carte avec le sud en haut.",
+    "hero_alt": "Illustration : Xiaoqi, petit personnage au corps carré turquoise, se tient au centre d’un tapis coloré quadrillé en trois par trois et tient une boussole"
+   },
+   "pt-BR": {
+    "title": "Nove Palácios do Qimen: direções, números e elementos",
+    "desc": "Conheça os Nove Palácios do Qimen: direções do bagua do Céu Posterior, números do Lo Shu, elementos, termos solares e mapa com o sul no topo.",
+    "hero_alt": "Ilustração: Xiaoqi, um pequeno personagem de corpo quadrado azul-esverdeado, está no centro de um tapete colorido em grade de três por três, segurando uma bússola"
+   },
+   "ja": {
+    "title": "奇門遁甲の九宮の見方｜後天八卦の方位・洛書の数字・五行の対応表",
+    "desc": "奇門遁甲の九宮を、後天八卦の方位、洛書の数字、五行、節気で一覧にしました。南を上にする理由、2つの巡り方、中五 の寄宮も紹介します。",
+    "hero_alt": "イラスト：青い四角い体の小奇が、3×3のカラフルなマットの中央に立ち、コンパスを手に持っています"
+   },
+   "ko": {
+    "title": "기문둔갑 구궁 보는 법: 후천팔괘 방위, 낙서 숫자와 오행 대조표",
+    "desc": "기문둔갑 구궁의 방위, 각도, 오행과 절기를 표로 살펴보고, 남쪽을 위에 두는 이유와 두 가지 이동 순서, 중궁의 기궁을 알아봐요.",
+    "hero_alt": "청록색 네모 몸을 가진 샤오치가 3×3 색깔 칸으로 된 바닥 매트 중앙에 서서 나침반을 들고 있는 삽화"
+   },
+   "vi": {
+    "title": "Cách xem Cửu Cung trong Kỳ Môn Độn Giáp: bảng phương vị, số Lạc Thư và ngũ hành",
+    "desc": "Bảng đối chiếu 9 cung theo phương vị, số Lạc Thư, ngũ hành và tiết khí, cùng cách đọc bàn có hướng nam ở trên.",
+    "hero_alt": "Tranh minh họa: Tiểu Kỳ có thân hình khối vuông màu xanh, đứng giữa tấm thảm ô màu ba nhân ba và cầm la bàn"
+   }
+  }
+ },
+ {
+  "slug": "qimen-nine-stars-eight-spirits",
+  "date": "2026-12-02",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/chengshi/runs/2026-12-02-qimen-nine-stars-eight-spirits",
+  "langs": {
+   "zh-Hant": {
+    "title": "奇門遁甲九星與八神：意思、吉凶分級、陽遁陰遁排法差在哪",
+    "desc": "九星是天蓬到天英，八神是值符到九天。一張表看懂本宮、五行、陰陽與各書吉凶分級，再講轉盤法天禽怎麼跟著天芮走，以及八神陽遁順排、陰遁逆排的圖解。",
+    "hero_alt": "插畫：青色方塊身體的小奇抬頭看著夜空，九顆不同顏色的星星圍成一圈"
+   },
+   "zh-Hans": {
+    "title": "奇门遁甲九星与八神：意思、吉凶分级、阳遁阴遁排法差在哪",
+    "desc": "九星是天蓬到天英，八神是值符到九天。一张表看懂本宫、五行、阴阳与各书吉凶分级，再讲转盘法天禽怎么跟着天芮走，以及八神阳遁顺排、阴遁逆排的图解。",
+    "hero_alt": "插画：青色方块身体的小奇抬头看着夜空，九颗不同颜色的星星围成一圈"
+   },
+   "en": {
+    "title": "Qimen Dunjia Nine Stars and Eight Spirits: Meanings and Order",
+    "desc": "A guide to the Nine Stars and Eight Spirits in Qimen Dunjia, including traditional ratings, rotating-plate placement, and Yang Dun and Yin Dun order.",
+    "hero_alt": "Illustration of Xiaoqi, a teal square mascot, looking up at nine differently colored stars arranged in a circle"
+   },
+   "es": {
+    "title": "Nueve Estrellas y Ocho Espíritus de Qimen Dunjia: guía",
+    "desc": "Guía de las Nueve Estrellas y los Ocho Espíritus de Qimen Dunjia: valoraciones tradicionales, posición en la placa giratoria y orden en Yang Dun y Yin Dun.",
+    "hero_alt": "Ilustración de Xiaoqi, una mascota cuadrada de color turquesa, que mira nueve estrellas de distintos colores dispuestas en círculo"
+   },
+   "de": {
+    "title": "Qimen Dunjia: neun Sterne und acht Geister verstehen",
+    "desc": "Ein Überblick über die neun Sterne und acht Geister im Qimen Dunjia: traditionelle Bewertungen, Positionen auf der rotierenden Platte und Yang Dun und Yin Dun.",
+    "hero_alt": "Illustration von Xiaoqi, einem türkisfarbenen, quadratischen Maskottchen, das zu neun verschiedenfarbigen Sternen im Kreis aufschaut"
+   },
+   "fr": {
+    "title": "Les neuf étoiles et huit esprits du Qimen Dunjia",
+    "desc": "Découvrez les neuf étoiles et les huit esprits du Qimen Dunjia, leur place sur le plateau tournant et leur ordre en Yang Dun et Yin Dun.",
+    "hero_alt": "Illustration de Xiaoqi, mascotte carrée bleu-vert, regardant neuf étoiles de couleurs différentes disposées en cercle"
+   },
+   "pt-BR": {
+    "title": "Nove Estrelas e Oito Espíritos no Qimen Dunjia: guia",
+    "desc": "Conheça as Nove Estrelas e os Oito Espíritos do Qimen Dunjia, suas avaliações tradicionais e sua posição no mapa de placa rotativa.",
+    "hero_alt": "Ilustração de Xiaoqi, um mascote quadrado verde-azulado, olhando para nove estrelas de cores diferentes dispostas em círculo"
+   },
+   "ja": {
+    "title": "奇門遁甲の九星と八神とは？意味・吉凶の分類・陽遁と陰遁の並べ方",
+    "desc": "九星と八神の意味、本宮・五行・陰陽、古書による吉凶の分類を表で紹介します。転盤で天禽が天芮とともに動く方法と、八神を陽遁では順に、陰遁では逆に並べる方法も図で説明します。",
+    "hero_alt": "イラスト：青い四角い体の小奇が夜空を見上げ、色の異なる9つの星が輪になっています"
+   },
+   "ko": {
+    "title": "기문둔갑 구성과 팔신 뜻, 길흉 등급과 양둔·음둔 배열 차이",
+    "desc": "구성과 팔신의 뜻, 본궁과 오행, 문헌별 길흉 등급을 살펴보고 전반에서 천금이 움직이는 법과 양둔·음둔의 팔신 배열을 그림으로 설명해요.",
+    "hero_alt": "삽화: 청록색 네모 몸을 한 샤오치가 밤하늘을 올려다보고, 색이 다른 별 아홉 개가 원을 이루고 있어요"
+   },
+   "vi": {
+    "title": "9 sao và 8 thần trong Kỳ Môn Độn Giáp: ý nghĩa, phân loại và cách an",
+    "desc": "Bảng về 9 sao và 8 thần, cách an sao theo chuyển bàn và thứ tự an thần trong dương độn, âm độn.",
+    "hero_alt": "Minh họa: Tiểu Kỳ có thân hình khối vuông màu xanh ngước nhìn bầu trời đêm, chín ngôi sao khác màu xếp thành vòng tròn"
+   }
+  }
+ },
+ {
+  "slug": "qimen-yin-yang-dun-ju-table",
+  "date": "2026-12-02",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/chengshi/runs/2026-12-02-qimen-yin-yang-dun-ju-table",
+  "langs": {
+   "zh-Hant": {
+    "title": "奇門遁甲局數怎麼定？二十四節氣局數表、陽遁陰遁、拆補與置閏",
+    "desc": "奇門局數由節氣和上中下三元決定。附二十四節氣局數表、十二符頭表、一個手排步驟例，再用同一個月的圖比較拆補法和置閏法差在哪幾天。",
+    "hero_alt": "插畫：青色方塊身體的小奇站在一個分成四季顏色的大圓盤旁，手上拿著一疊空白卡片"
+   },
+   "zh-Hans": {
+    "title": "奇门遁甲局数怎么定？二十四节气局数表、阳遁阴遁、拆补与置闰",
+    "desc": "奇门局数由节气和上中下三元决定。附二十四节气局数表、十二符头表、一个手排步骤例，再用同一个月的图比较拆补法和置闰法差在哪几天。",
+    "hero_alt": "插画：青色方块身体的小奇站在一个分成四季颜色的大圆盘旁，手上拿着一叠空白卡片"
+   },
+   "en": {
+    "title": "Qimen Dunjia Chart Numbers: 24 Solar Terms, Yang Dun and Yin Dun",
+    "desc": "Learn how solar terms and three five-day cycles set a Qimen chart number. Includes a 24-term table, a worked example, and a comparison of Chaibu and Zhirun.",
+    "hero_alt": "Illustration of Xiaoqi, a teal square mascot, standing beside a large wheel divided into four seasonal colors and holding a stack of blank cards"
+   },
+   "es": {
+    "title": "Números de carta de Qimen: términos solares, Yang y Yin Dun",
+    "desc": "Cómo los términos solares y los ciclos de cinco días fijan el número de una carta de Qimen. Incluye una tabla de 24 términos y ejemplos.",
+    "hero_alt": "Ilustración de Xiaoqi, una mascota cuadrada de color turquesa, junto a una gran rueda dividida en cuatro colores estacionales y con una pila de tarjetas en blanco"
+   },
+   "de": {
+    "title": "Qimen Dunjia: Chart-Zahlen für die 24 Jahresabschnitte",
+    "desc": "Wie Jahresabschnitte und drei Fünftagezyklen die Chart-Zahl bestimmen. Mit Tabelle, Beispiel und Vergleich von Chaibu und Zhirun.",
+    "hero_alt": "Illustration von Xiaoqi, einem türkisfarbenen, quadratischen Maskottchen. Xiaoqi steht neben einem großen Rad in vier Jahreszeitenfarben und hält einen Stapel leerer Karten."
+   },
+   "fr": {
+    "title": "Table des 24 périodes solaires et des nombres de cartes Qimen",
+    "desc": "Comment les périodes solaires et les cycles de 5 jours déterminent un nombre de carte Qimen, avec un exemple et une comparaison entre Chaibu et Zhirun.",
+    "hero_alt": "Illustration de Xiaoqi, mascotte carrée bleu-vert, à côté d’une grande roue divisée en quatre couleurs saisonnières, tenant une pile de cartes vierges"
+   },
+   "pt-BR": {
+    "title": "Números do mapa Qimen: 24 termos solares, Yang e Yin Dun",
+    "desc": "Entenda como os termos solares e três ciclos de cinco dias definem o número de um mapa Qimen. Inclui tabela, exemplo e comparação entre Chaibu e Zhirun.",
+    "hero_alt": "Ilustração de Xiaoqi, um mascote quadrado verde-azulado, ao lado de uma grande roda dividida em quatro cores sazonais, segurando uma pilha de cartões em branco"
+   },
+   "ja": {
+    "title": "奇門遁甲の局数の決め方は？二十四節気の局数表と陽遁・陰遁、拆補・置閏",
+    "desc": "奇門遁甲の局数を節気と上・中・下元から決める方法を、二十四節気の局数表、十二の符頭、手順例、拆補と置閏の比較で紹介します。",
+    "hero_alt": "イラスト：青緑色の四角い体をした小奇が、四季の色に分かれた大きな円盤のそばに立ち、白紙のカードを束にして持っています"
+   },
+   "ko": {
+    "title": "기문둔갑 국수 정하는 법: 24절기 국수표와 양둔·음둔, 철보·치윤",
+    "desc": "절기와 상·중·하원으로 국수를 정하는 법을 살펴봐요. 24절기 국수표와 12개 부두표, 수작업 예시로 철보와 치윤의 차이를 비교해요.",
+    "hero_alt": "삽화: 청록색 네모 몸을 가진 샤오치가 사계절 색으로 나뉜 커다란 원판 옆에서 빈 카드 여러 장을 들고 있어요"
+   },
+   "vi": {
+    "title": "Cách xác định cục số Kỳ Môn Độn Giáp: bảng 24 tiết khí, dương độn và âm độn",
+    "desc": "Tra cục số theo tiết khí và tam nguyên, kèm bảng 24 tiết khí, ví dụ lập bàn và so sánh sách bổ với trí nhuận.",
+    "hero_alt": "Minh họa: Tiểu Kỳ với thân hình khối vuông màu xanh đứng cạnh một đĩa tròn lớn chia theo màu bốn mùa, trên tay cầm một xấp thẻ trắng"
+   }
+  }
+ },
+ {
   "slug": "pick-a-time-for-moving-or-signing",
   "date": "2026-11-29",
   "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/chengshi/runs/2026-11-29-pick-a-time-for-moving-or-signing",
