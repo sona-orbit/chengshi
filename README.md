@@ -2,7 +2,7 @@
 
 Chengshi is an iPhone app for personal timing and reflection with the traditional Chinese calendar. Enter your birth date once; each evening it shows tomorrow's energy, which of the twelve two-hour periods suit you, and the full nine-palace Qimen Dunjia chart, so you can pick a time before a talk, a trip or a decision. It is for people who want to plan with BaZi and Qimen Dunjia and check the suggestions against their own days.
 
-[Website (English)](https://sonaorbit.app/chengshi/en/) · [App Store](https://apps.apple.com/app/id6836862963) · [Screens tour](https://sonaorbit.app/chengshi/en/screens/) · [Support](https://sonaorbit.app/chengshi/en/support/) · [Privacy](https://sonaorbit.app/chengshi/en/privacy/)
+[Website (English)](https://sona-orbit.github.io/chengshi/en/) · [App Store](https://apps.apple.com/app/id6836862963) · [Screens tour](https://sona-orbit.github.io/chengshi/en/screens/) · [Support](https://sona-orbit.github.io/chengshi/en/support/) · [Privacy](https://sona-orbit.github.io/chengshi/en/privacy/)
 
 ## Features
 
@@ -17,13 +17,13 @@ Chengshi is an iPhone app for personal timing and reflection with the traditiona
 
 ## Guides
 
-- [The 12 Chinese Hours of the Day: Times, Animals and How to Read Them](https://sonaorbit.app/chengshi/en/blog/twelve-chinese-hours-chart/)
-- [How to Read a Qimen Dunjia Chart: Palaces, Doors, and Signs](https://sonaorbit.app/chengshi/en/blog/qimen-dunjia-chart-basics/)
-- [How to Pick a Good Time to Move or Sign a Contract with Qimen Dunjia](https://sonaorbit.app/chengshi/en/blog/pick-a-time-for-moving-or-signing/)
+- [The 12 Chinese Hours of the Day: Times, Animals and How to Read Them](https://sona-orbit.github.io/chengshi/en/blog/twelve-chinese-hours-chart/)
+- [How to Read a Qimen Dunjia Chart: Palaces, Doors, and Signs](https://sona-orbit.github.io/chengshi/en/blog/qimen-dunjia-chart-basics/)
+- [How to Pick a Good Time to Move or Sign a Contract with Qimen Dunjia](https://sona-orbit.github.io/chengshi/en/blog/pick-a-time-for-moving-or-signing/)
 
 ## About this repository
 
-- Source of the Chengshi website, served by GitHub Pages at https://sonaorbit.app/chengshi/
+- Source of the Chengshi website, served by GitHub Pages at https://sona-orbit.github.io/chengshi/
 - Home, screens tour, support, privacy and terms pages in ten languages: Traditional Chinese (default), and `/zh-hans/`, `/en/`, `/ja/`, `/ko/`, `/es/`, `/de/`, `/fr/`, `/pt-br/`, `/vi/`. The app follows the iPhone's language (the same ten).
 - Static HTML and CSS, no build step on this repository.
 - Published by Sona Orbit. To report a problem, use 回報問題 (Report a problem) in the app's Settings.
