@@ -1,5 +1,62 @@
 [
  {
+  "slug": "qimen-direction-iphone-compass",
+  "date": "2026-12-03",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/chengshi/runs/2026-12-03-qimen-direction-iphone-compass",
+  "langs": {
+   "zh-Hant": {
+    "title": "奇門遁甲方位怎麼看？八方度數表與 iPhone 指南針用法",
+    "desc": "奇門遁甲看方位，八個方向各 45 度，用真北對照現在這個時辰的盤。附八方度數對照表、真北和磁北的差別、指南針受干擾怎麼辦，以及用 iPhone 看方向的步驟。",
+    "hero_alt": "插畫：小奇拿著黃色羽扇站在一個分成八格的大圓盤旁，圓盤上方有一個指標"
+   },
+   "zh-Hans": {
+    "title": "奇门遁甲方位怎么看？八方度数表与 iPhone 指南针用法",
+    "desc": "奇门遁甲看方位，八个方向各 45 度，用真北对照现在这个时辰的盘。附八方度数对照表、真北和磁北的差别、指南针受干扰怎么办，以及用 iPhone 看方向的步骤。",
+    "hero_alt": "插画：小奇拿著黄色羽扇站在一个分成八格的大圆盘旁，圆盘上方有一个指标"
+   },
+   "en": {
+    "title": "Qimen Dunjia Directions: Degrees and iPhone Compass Guide",
+    "desc": "Match the eight Qimen directions to compass degrees, check true north on your iPhone, and see what to do when the compass is unstable.",
+    "hero_alt": "Illustration of Xiaoqi holding a yellow feather fan beside a large circle divided into eight sections, with a pointer above it"
+   },
+   "es": {
+    "title": "Direcciones Qimen Dunjia: grados y brújula del iPhone",
+    "desc": "Consulta los grados de las ocho direcciones Qimen, comprueba el norte geográfico en tu iPhone y aprende qué hacer si la brújula es inestable.",
+    "hero_alt": "Ilustración de Xiaoqi con un abanico amarillo de plumas junto a un gran círculo dividido en ocho secciones, con un indicador encima"
+   },
+   "de": {
+    "title": "Qimen-Dunjia-Richtungen: Gradzahlen und iPhone-Kompass",
+    "desc": "Ordne die acht Qimen-Richtungen den Gradzahlen zu, prüfe geografisch Nord auf dem iPhone und erfahre, was bei einem instabilen Kompass hilft.",
+    "hero_alt": "Illustration von Xiaoqi mit einem gelben Federfächer neben einem großen Kreis, der in acht Abschnitte geteilt ist und über dem ein Zeiger steht"
+   },
+   "fr": {
+    "title": "Directions Qimen Dunjia : degrés et boussole sur iPhone",
+    "desc": "Repérez les huit directions Qimen en degrés, vérifiez le nord géographique sur iPhone et sachez quoi faire si la boussole est instable.",
+    "hero_alt": "Illustration de Xiaoqi tenant un éventail jaune en plumes à côté d’un grand cercle divisé en huit secteurs, avec un pointeur au-dessus"
+   },
+   "pt-BR": {
+    "title": "Direções do Qimen Dunjia: graus e bússola do iPhone",
+    "desc": "Veja os graus das oito direções do Qimen, confira o norte verdadeiro no iPhone e saiba o que fazer se a bússola estiver instável.",
+    "hero_alt": "Ilustração de Xiaoqi segurando um leque de penas amarelas ao lado de um grande círculo dividido em oito partes, com um ponteiro acima"
+   },
+   "ja": {
+    "title": "奇門遁甲の方位はどう見る？八方の角度表と iPhone コンパスの使い方",
+    "desc": "奇門遁甲の八方はそれぞれ 45 度です。真北を基準に時辰の盤を確認します。角度表、真北と磁北の違い、コンパスが不安定なときの対処法、iPhone での見方を紹介します。",
+    "hero_alt": "イラスト：黄色い羽扇を持った小奇が、八つに分かれた大きな円盤の横に立ち、円盤の上には指針があります"
+   },
+   "ko": {
+    "title": "기문둔갑 방위 보는 법: 8방위 각도표와 iPhone 나침반 사용법",
+    "desc": "기문둔갑의 8방위는 각각 45도예요. 각도표와 진북·자북의 차이, 나침반 간섭 대처법, iPhone으로 방향을 확인하는 방법을 알아봐요.",
+    "hero_alt": "삽화: 샤오치가 노란 깃털 부채를 들고 8칸으로 나뉜 큰 원판 옆에 서 있고, 원판 위에는 표시가 있어요"
+   },
+   "vi": {
+    "title": "Cách xem hướng trong Kỳ Môn Độn Giáp: bảng độ 8 hướng và la bàn iPhone",
+    "desc": "Bảng độ 8 hướng Kỳ Môn Độn Giáp, cách dùng la bàn iPhone, phân biệt bắc thực với bắc từ và xử lý nhiễu.",
+    "hero_alt": "Tranh minh họa: Tiểu Kỳ cầm quạt lông màu vàng đứng cạnh một vòng tròn lớn chia thành 8 ô, phía trên vòng tròn có một kim chỉ hướng"
+   }
+  }
+ },
+ {
   "slug": "qimen-eight-doors-meaning",
   "date": "2026-12-02",
   "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/chengshi/runs/2026-12-02-qimen-eight-doors-meaning",
