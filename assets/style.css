@@ -58,25 +58,14 @@ button { font: inherit; color: inherit; }
 .brand { display: flex; align-items: center; gap: 0.625rem; text-decoration: none; color: var(--ink); font-family: var(--round); font-weight: 800; font-size: 1.25rem; }
 .brand img { border-radius: 0.5rem; border: 0.125rem solid var(--ink); }
 .top-nav { display: flex; gap: 0.25rem; margin-left: auto; }
-.top-nav a, .lang-menu summary { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.9375rem; padding: 0.375rem 0.75rem; border-radius: 999rem; border: 0.125rem solid transparent; white-space: nowrap; }
-.top-nav a:hover, .lang-menu summary:hover { border-color: var(--ink); background: var(--card); }
+.top-nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.9375rem; padding: 0.375rem 0.75rem; border-radius: 999rem; border: 0.125rem solid transparent; white-space: nowrap; }
+.top-nav a:hover { border-color: var(--ink); background: var(--card); }
 .top-nav a[aria-current] { background: var(--soft); }
-/* language menu: a globe and the current language; opens a list of the ten */
-.lang-menu { position: relative; flex: none; }
-.lang-menu summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 0.375rem; border-color: var(--ink); }
-.lang-menu summary::-webkit-details-marker { display: none; }
-.lang-menu[open] summary { background: var(--card); }
-.globe { width: 1rem; height: 1rem; border: 0.125rem solid currentColor; border-radius: 50%; position: relative; display: inline-block; flex: none; }
-.globe::before { content: ""; position: absolute; inset: -0.125rem 0.1875rem; border: 0.125rem solid currentColor; border-radius: 50%; border-block: 0; }
-.globe::after { content: ""; position: absolute; inset-inline: 0; top: calc(50% - 0.0625rem); border-top: 0.125rem solid currentColor; }
-.lang-menu nav { position: absolute; right: 0; top: calc(100% + 0.5rem); z-index: 6; display: grid; min-width: 12rem; padding: 0.375rem; background: var(--card); border: var(--outline); border-radius: 1rem; }
-.lang-menu nav a { color: var(--ink); text-decoration: none; padding: 0.375rem 0.75rem; border-radius: 0.625rem; font-weight: 600; font-size: 0.9375rem; }
-.lang-menu nav a:hover { background: var(--soft); }
-.lang-menu nav a[aria-current] { background: var(--tint-good); }
-.foot-langs { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.875rem; }
+/* languages: only here, the footer's last line (current one bold, not a link) */
+.foot-langs { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.875rem; padding-top: 0.75rem; border-top: 0.0625rem solid var(--line, rgba(0,0,0,.12)); }
 .foot-langs a { color: var(--muted); }
-.foot-langs a[aria-current] { color: var(--ink); font-weight: 700; text-decoration: none; }
-.nf-langs { justify-content: center; margin-top: 1.5rem; }
+.foot-langs b { color: var(--ink); font-weight: 700; }
+.nf-langs { justify-content: center; margin-top: 1.5rem; border-top: 0; }
 
 /* ---- hero ---- */
 .hero { padding: 3.5rem 0 3rem; overflow: hidden; }
@@ -304,6 +293,16 @@ section { padding: 3.5rem 0; }
 .nf { text-align: center; padding-top: 3rem; }
 .nf picture { width: 10rem; margin-bottom: 1rem; }
 
+/* ---- 最近加上的功能 ---- */
+.news { padding: 3rem 0 1rem; }
+.news-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.news-card { display: grid; grid-template-rows: auto 1fr; gap: 1.25rem; background: var(--card); border: var(--outline); border-radius: 1.5rem; padding: 1.5rem; }
+.news-card h3 { font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem); font-weight: 900; margin: 0.625rem 0 0.5rem; }
+.news-card .tab { padding: 0.125rem 0.875rem; }
+.news-text p:last-child { margin: 0; }
+.news-shot { position: relative; align-self: end; }
+.news-shot .phone { width: min(17rem, 74vw); }
+
 /* ---- footer ---- */
 .foot { border-top: var(--outline); background: var(--card); padding: 2rem 0; font-size: 0.9375rem; }
 .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1rem 2rem; align-items: start; }
@@ -333,7 +332,7 @@ section { padding: 3.5rem 0; }
   body { font-size: 1rem; }
   .top-bar { gap: 0.5rem; }
   .top-nav { margin-left: auto; }
-  .top-nav a, .lang-menu summary { padding: 0.25rem 0.5rem; font-size: 0.875rem; }
+  .top-nav a { padding: 0.25rem 0.5rem; font-size: 0.875rem; }
   .lang-cur { display: none; }
   .brand span { font-size: 1.125rem; }
   .hero { padding-top: 2rem; }
@@ -345,6 +344,7 @@ section { padding: 3.5rem 0; }
   .rose { width: 9rem; margin-inline: auto; }
   .facts, .plan-grid, .demo-learn ol { grid-template-columns: 1fr; }
   .sec-head.with-art picture, .doc-head picture { width: 5rem; }
+  .news-grid { grid-template-columns: 1fr; }
   .foot-grid { grid-template-columns: 1fr; }
   .foot-links { justify-content: flex-start; }
   .end { flex-direction: column; text-align: center; }
